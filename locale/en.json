@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "API credit monitor",
+    "description": "Shows your DeepSeek balance below the composer, including the latest observed change and today's net movement. Click the balance to inspect top-up and bonus wallets, the balance trend, and recent changes, or open DeepSeek's official usage and top-up pages from the top of the dialog; it refreshes automatically while a page is visible and offers manual refresh. The signed-in DeepSeek account is preferred; when signed out, a configured DEEPSEEK_API_KEY uses the official API-key balance endpoint instead. Only local balance observations are stored; keys and account tokens are never saved by this plugin."
+  }
+}
